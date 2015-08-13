@@ -1,3 +1,3 @@
-# bl1 is a blog example using express.
+# bl1 - a blog using express.
 
 it mainly uses form to post and get data from mongodb.
